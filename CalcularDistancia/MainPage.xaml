@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalcularDistancia.MainPage"
+             BackgroundColor="AliceBlue">
+
+    <ScrollView>
+
+        <StackLayout>   
+        <Label Text="Calculo de distância em plano cartesiano" 
+               TextColor="Black" FontSize="Large" HorizontalTextAlignment="Center" Margin="0,0,0,10"/>
+
+        <Label Text="Digite a coordenada X1" FontSize="Medium"/>
+        <Entry x:Name="txX1" Keyboard="Numeric" HorizontalOptions="Start"
+       MaxLength="5" WidthRequest="10" Placeholder="2"/>
+
+        <Label Text="Digite a coordenada X2" FontSize="Medium"/>
+        <Entry x:Name="txX2" Keyboard="Numeric" HorizontalOptions="Start"
+MaxLength="5" WidthRequest="10" Placeholder="2"/>
+
+
+        <Label Text="Digite a coordenada Y1" FontSize="Medium"/>
+        <Entry x:Name="txY1" Keyboard="Numeric" HorizontalOptions="Start"
+MaxLength="5" WidthRequest="10" Placeholder="2"/>
+
+
+        <Label Text="Digite a coordenada Y2" FontSize="Medium"/>
+        <Entry x:Name="txY2" Keyboard="Numeric" HorizontalOptions="Start"
+MaxLength="5" WidthRequest="10" Placeholder="2"/>
+
+            <Button x:Name="calcularDistancia" Clicked="Button_Clicked" Text="Calcular Agora"
+                    FontSize="Small" TextColor="Black" HorizontalOptions="Center" WidthRequest="100"/>
+
+
+            <Label Text="Distancia" FontSize="Large" TextColor="Red" FontAttributes="Bold"/>
+            <Entry x:Name="txDistancia" IsEnabled="False" HorizontalTextAlignment="Start" Text=""/>
+            
+        </StackLayout>
+    </ScrollView>
+ 
+</ContentPage>
